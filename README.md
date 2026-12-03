@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg?v=5" width="100%" alt="HUAKUN" />
+  <img src="./assets/banner.svg" width="100%" alt="HUAKUN" />
 </div>
 
 <div align="center">
