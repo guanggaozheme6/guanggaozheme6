@@ -20,10 +20,7 @@
       <b>Huakun Li</b><br />
       <sub>Embedded systems · Python / C</sub>
       <br /><br />
-      <code>now</code>&nbsp;&nbsp;&nbsp;麦轮底盘 + 平面 2R 臂 · STM32F103 · PS2<br />
-      <code>learn</code>&nbsp;DH 参数对 URDF · 7dof 控制流 · C++ 分层<br />
-      <code>build</code>&nbsp;机械臂下位机 · 双臂 7dof · WORD_QUIZ<br />
-      <code>aim</code>&nbsp;&nbsp;&nbsp;仿真跑通，再上真机
+      <code>sicking</code>&nbsp;&nbsp;&nbsp邪王真眼的魔力你不知道吧<br />
       <br /><br />
       <sub>「先把东西跑通，再谈说得好不好听。」</sub>
     </td>
