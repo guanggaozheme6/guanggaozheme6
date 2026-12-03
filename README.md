@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=FF6FA5&center=true&vCenter=true&width=640&lines=Embedded+control+systems;STM32F1+%2B+H7+%C2%B7+CAN+%C2%B7+servo+loops;simulate+first%2C+then+flash" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=FF6FA5&center=true&vCenter=true&width=640&lines=RoboMaster+Gmaster" alt="typing" />
 </div>
 
 <div align="center">
@@ -70,14 +70,3 @@
 <div align="center">
   <img src="./assets/divider.svg?v=5" width="100%" alt="" />
 </div>
-
-<details>
-<summary><code>▸ 原图</code></summary>
-
-<br />
-
-<div align="center">
-  <img src="./assets/character.jpg?v=5" width="640" alt="character" />
-</div>
-
-</details>
