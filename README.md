@@ -3,10 +3,6 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=FF6FA5&center=true&vCenter=true&width=640&lines=RoboMaster+Gmaster" alt="typing" />
-</div>
-
-<div align="center">
   <img src="./assets/wave.svg?v=2" width="100%" alt="" />
 </div>
 
